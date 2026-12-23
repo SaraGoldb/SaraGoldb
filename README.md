@@ -1,11 +1,7 @@
-# Hi there, I'm Sara 👋
+ 🚀 Software engineer with background in quantum computing, data science, web dev, and teaching.
 
-Software engineer with a background in quantum computing, data science, web dev, and teaching.
+📚 MS in CS (OMSCS) student @ Georgia Tech
 
-- 📚 MS in CS (OMSCS) student @ Georgia Tech
-- 🎓 B.S. Computer Science @ Yeshiva University, Summa Cum Laude, Honors, Dean's List, CS Award Recipient
+🎓 B.S. Computer Science @ Yeshiva University, Summa Cum Laude, Honors, Dean's List, CS Award Recipient
 
-## Featured project
-**[The Accessible Hygienist](https://github.com/SaraGoldb/the-accessible-hygienist)**: An app for managing patient data, logging sessions, and generating AI care plans.
-
-Next.js · React · Supabase (PostgreSQL, Row Level Security) · Clerk authentication · Stripe · Anthropic Claude API · Vercel · Sentry · pnpm · Git · TypeScript · JavaScript · HTML · CSS · Tailwind CSS · shadcn/ui · Radix UI
+🛠️ Python · SQL · C · C++ · Java · R · Qiskit · PLY · Scheme · Prolog · TypeScript · JavaScript · HTML · CSS · LaTeX · Awk/Gawk · Next.js · React · Tailwind CSS · shadcn/ui · Radix UI · Tkinter · Supabase (PostgreSQL, Row Level Security) · Clerk authentication · Stripe · Anthropic Claude API · Vercel · Sentry · Git · Emacs · npm · pnpm
