@@ -1,4 +1,4 @@
- 🚀 Software engineer with background in quantum computing, data science, web dev, and teaching.
+ **🚀 Software engineer with background in quantum computing, data science, web dev, and teaching.**
 
 📚 MS in CS (OMSCS) student @ Georgia Tech
 
